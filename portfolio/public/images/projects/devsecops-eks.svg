@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0B0B0C"/>
+  <!-- Header -->
+  <text x="64" y="68" fill="#A1A1AA" font-family="monospace" font-size="13" letter-spacing="2">DEPLOYMENT ARCHITECTURE // DEVSECOPS PIPELINE</text>
+  <rect x="976" y="48" width="240" height="32" rx="6" fill="#141416" stroke="#27272A"/>
+  <circle cx="996" cy="64" r="4" fill="#DC2626"/>
+  <text x="1010" y="69" fill="#D4D4D8" font-family="monospace" font-size="12">CLUSTER HEALTHY · 99.98%</text>
+  <line x1="64" y1="98" x2="1216" y2="98" stroke="#27272A"/>
+
+  <!-- Pipeline Connectors -->
+  <line x1="264" y1="240" x2="308" y2="240" stroke="#3F3F46" stroke-width="2"/>
+  <line x1="508" y1="240" x2="552" y2="240" stroke="#3F3F46" stroke-width="2"/>
+  <line x1="752" y1="240" x2="796" y2="240" stroke="#DC2626" stroke-width="2.5"/>
+  <circle cx="796" cy="240" r="5" fill="#DC2626"/>
+  <line x1="996" y1="240" x2="1040" y2="240" stroke="#3F3F46" stroke-width="2"/>
+
+  <!-- Stage 1 -->
+  <rect x="64" y="140" width="200" height="200" rx="12" fill="#141416" stroke="#27272A"/>
+  <text x="86" y="182" fill="#71717A" font-family="monospace" font-size="11">01 // CI/CD</text>
+  <text x="86" y="214" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">GitHub Actions</text>
+  <text x="86" y="246" fill="#A1A1AA" font-family="monospace" font-size="12">Lint · Scan · Build</text>
+  <rect x="86" y="274" width="94" height="26" rx="5" fill="#1C1C1F" stroke="#27272A"/>
+  <text x="102" y="291" fill="#E4E4E7" font-family="monospace" font-size="11">PASSED</text>
+
+  <!-- Stage 2 -->
+  <rect x="308" y="140" width="200" height="200" rx="12" fill="#141416" stroke="#27272A"/>
+  <text x="330" y="182" fill="#71717A" font-family="monospace" font-size="11">02 // CONTAINER</text>
+  <text x="330" y="214" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">Docker</text>
+  <text x="330" y="246" fill="#A1A1AA" font-family="monospace" font-size="12">Multi-stage 184MB</text>
+  <rect x="330" y="274" width="94" height="26" rx="5" fill="#1C1C1F" stroke="#27272A"/>
+  <text x="348" y="291" fill="#E4E4E7" font-family="monospace" font-size="11">BUILT</text>
+
+  <!-- Stage 3 -->
+  <rect x="552" y="140" width="200" height="200" rx="12" fill="#141416" stroke="#27272A"/>
+  <text x="574" y="182" fill="#71717A" font-family="monospace" font-size="11">03 // IAC</text>
+  <text x="574" y="214" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">Terraform</text>
+  <text x="574" y="246" fill="#A1A1AA" font-family="monospace" font-size="12">VPC · IAM · Nodes</text>
+  <rect x="574" y="274" width="104" height="26" rx="5" fill="#1C1C1F" stroke="#27272A"/>
+  <text x="590" y="291" fill="#E4E4E7" font-family="monospace" font-size="11">APPLIED</text>
+
+  <!-- Stage 4 -->
+  <rect x="796" y="140" width="200" height="200" rx="12" fill="#141416" stroke="#DC2626" stroke-opacity="0.7"/>
+  <text x="818" y="182" fill="#DC2626" font-family="monospace" font-size="11">04 // CLUSTER</text>
+  <text x="818" y="214" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">AWS EKS</text>
+  <text x="818" y="246" fill="#A1A1AA" font-family="monospace" font-size="12">Kubernetes · HPA</text>
+  <rect x="818" y="274" width="106" height="26" rx="5" fill="#DC2626" fill-opacity="0.16" stroke="#DC2626"/>
+  <text x="836" y="291" fill="#F4F4F5" font-family="monospace" font-size="11">RUNNING</text>
+
+  <!-- Stage 5 -->
+  <rect x="1040" y="140" width="176" height="200" rx="12" fill="#141416" stroke="#27272A"/>
+  <text x="1060" y="182" fill="#71717A" font-family="monospace" font-size="11">05 // METRICS</text>
+  <text x="1060" y="214" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">Prometheus</text>
+  <text x="1060" y="246" fill="#A1A1AA" font-family="monospace" font-size="12">Scrape 15s</text>
+  <rect x="1060" y="274" width="106" height="26" rx="5" fill="#1C1C1F" stroke="#27272A"/>
+  <text x="1076" y="291" fill="#E4E4E7" font-family="monospace" font-size="11">ACTIVE</text>
+
+  <!-- Observability Chart -->
+  <text x="64" y="408" fill="#A1A1AA" font-family="monospace" font-size="13" letter-spacing="1.5">OBSERVABILITY // CLUSTER LATENCY METRICS</text>
+  <rect x="64" y="428" width="1152" height="228" rx="14" fill="#141416" stroke="#27272A"/>
+  <text x="96" y="466" fill="#F4F4F5" font-family="sans-serif" font-size="16" font-weight="600">API Gateway &amp; EKS Pod Latency</text>
+  <text x="818" y="466" fill="#A1A1AA" font-family="monospace" font-size="12">P99: 18.4ms  ·  ERR: 0.01%  ·  CPU: 42.6%</text>
+
+  <!-- Grid lines inside chart -->
+  <g stroke="#27272A" stroke-dasharray="4 4">
+    <line x1="96" y1="504" x2="1184" y2="504"/>
+    <line x1="96" y1="556" x2="1184" y2="556"/>
+    <line x1="96" y1="608" x2="1184" y2="608"/>
+  </g>
+  <!-- P50 Line -->
+  <polyline points="96,600 180,588 264,595 348,582 432,592 516,580 600,590 684,584 768,594 852,582 936,590 1020,586 1104,592 1184,586" stroke="#52525B" stroke-width="2" fill="none"/>
+  <!-- P99 Line -->
+  <polyline points="96,574 180,554 264,568 348,548 432,566 516,542 600,564 684,552 768,570 852,548 936,562 1020,556 1104,568 1184,550" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+  <text x="96" y="636" fill="#71717A" font-family="monospace" font-size="11">00:00</text>
+  <text x="366" y="636" fill="#71717A" font-family="monospace" font-size="11">06:00</text>
+  <text x="636" y="636" fill="#71717A" font-family="monospace" font-size="11">12:00</text>
+  <text x="906" y="636" fill="#71717A" font-family="monospace" font-size="11">18:00</text>
+  <text x="1146" y="636" fill="#71717A" font-family="monospace" font-size="11">24:00</text>
+</svg>

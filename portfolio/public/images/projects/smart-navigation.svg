@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0B0B0C"/>
+  <text x="64" y="64" fill="#71717A" font-family="monospace" font-size="12" letter-spacing="2">MOBILE TELEMETRY // SMART NAVIGATION ASSISTANT</text>
+  <text x="920" y="64" fill="#71717A" font-family="monospace" font-size="12" letter-spacing="1.5">ANDROID · MAPBOX SDK · MQTT</text>
+
+  <!-- Left Phone: Map View -->
+  <rect x="296" y="106" width="308" height="568" rx="36" fill="#141416" stroke="#3F3F46" stroke-width="2"/>
+  <rect x="312" y="122" width="276" height="536" rx="26" fill="#0E0E10"/>
+  <!-- Abstract dark street map -->
+  <g stroke="#27272A" stroke-width="1.5">
+    <line x1="312" y1="220" x2="588" y2="260"/><line x1="312" y1="340" x2="588" y2="300"/>
+    <line x1="312" y1="450" x2="588" y2="490"/><line x1="390" y1="122" x2="360" y2="658"/>
+    <line x1="486" y1="122" x2="520" y2="658"/><line x1="312" y1="540" x2="588" y2="510"/>
+  </g>
+  <!-- Route path -->
+  <polyline points="494,554 446,482 478,402 418,332 462,256" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="462" cy="256" r="7" fill="#DC2626"/>
+  <circle cx="418" cy="332" r="6" fill="#F4F4F5" stroke="#DC2626" stroke-width="3"/>
+
+  <!-- Alert badge on map -->
+  <rect x="336" y="156" width="228" height="44" rx="10" fill="#18181B" stroke="#27272A"/>
+  <circle cx="356" cy="178" r="4" fill="#DC2626"/>
+  <text x="370" y="182" fill="#F4F4F5" font-family="monospace" font-size="11">POTHOLE DETECTED · 12m</text>
+
+  <!-- Bottom nav sheet -->
+  <rect x="328" y="560" width="244" height="78" rx="14" fill="#18181B" stroke="#27272A"/>
+  <text x="348" y="592" fill="#F4F4F5" font-family="sans-serif" font-size="16" font-weight="600">Heading South-East</text>
+  <text x="348" y="618" fill="#A1A1AA" font-family="monospace" font-size="11">38 km/h · Surface: Anomaly</text>
+
+  <!-- Right Phone: Telemetry View -->
+  <rect x="676" y="106" width="308" height="568" rx="36" fill="#141416" stroke="#3F3F46" stroke-width="2"/>
+  <rect x="692" y="122" width="276" height="536" rx="26" fill="#0E0E10"/>
+  <text x="716" y="176" fill="#F4F4F5" font-family="sans-serif" font-size="18" font-weight="700">Smart Navigation</text>
+  <text x="716" y="198" fill="#71717A" font-family="monospace" font-size="11">Live Surface Telemetry</text>
+
+  <!-- Waveform graph -->
+  <rect x="716" y="222" width="228" height="148" rx="10" fill="#141416" stroke="#27272A"/>
+  <polyline points="732,306 756,298 776,312 794,254 810,336 832,292 856,304 880,296 904,306 928,298" stroke="#A1A1AA" stroke-width="2" fill="none"/>
+  <circle cx="794" cy="254" r="4" fill="#DC2626"/>
+
+  <!-- Metric tiles -->
+  <rect x="716" y="388" width="108" height="74" rx="10" fill="#141416" stroke="#27272A"/>
+  <text x="730" y="414" fill="#71717A" font-family="monospace" font-size="10">SMOOTHNESS</text>
+  <text x="730" y="444" fill="#F4F4F5" font-family="sans-serif" font-size="20" font-weight="700">8.4 / 10</text>
+
+  <rect x="836" y="388" width="108" height="74" rx="10" fill="#141416" stroke="#27272A"/>
+  <text x="850" y="414" fill="#71717A" font-family="monospace" font-size="10">Z-ACCEL</text>
+  <text x="850" y="444" fill="#F4F4F5" font-family="sans-serif" font-size="20" font-weight="700">0.12g</text>
+
+  <!-- Log -->
+  <rect x="716" y="482" width="228" height="144" rx="10" fill="#141416" stroke="#27272A"/>
+  <text x="732" y="510" fill="#71717A" font-family="monospace" font-size="10">REAL-TIME SENSOR LOG</text>
+  <text x="732" y="538" fill="#A1A1AA" font-family="monospace" font-size="10">[09:42:15] ACCEL_Z STABLE</text>
+  <text x="732" y="562" fill="#A1A1AA" font-family="monospace" font-size="10">[09:42:18] GYRO_Y +1.2°/s</text>
+  <text x="732" y="586" fill="#DC2626" font-family="monospace" font-size="10">[09:42:21] ANOMALY TAGGED</text>
+  <text x="732" y="610" fill="#A1A1AA" font-family="monospace" font-size="10">[09:42:24] MQTT SYNC OK</text>
+</svg>

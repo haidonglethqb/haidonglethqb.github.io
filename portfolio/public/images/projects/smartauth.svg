@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" fill="none">
+  <rect width="1280" height="720" fill="#0B0B0C"/>
+  <!-- Subtle technical grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="120" x2="1280" y2="120"/><line x1="0" y1="240" x2="1280" y2="240"/>
+    <line x1="0" y1="360" x2="1280" y2="360"/><line x1="0" y1="480" x2="1280" y2="480"/>
+    <line x1="0" y1="600" x2="1280" y2="600"/><line x1="320" y1="0" x2="320" y2="720"/>
+    <line x1="640" y1="0" x2="640" y2="720"/><line x1="960" y1="0" x2="960" y2="720"/>
+  </g>
+  <!-- Top Header -->
+  <text x="64" y="68" fill="#DC2626" font-family="monospace" font-size="14" letter-spacing="2">PROJECT 01 // SMARTAUTH</text>
+  <text x="64" y="106" fill="#F4F4F5" font-family="sans-serif" font-size="30" font-weight="700">Edge IoT Face &amp; Gesture Authentication</text>
+  <rect x="978" y="54" width="238" height="32" rx="6" fill="#141416" stroke="#27272A"/>
+  <circle cx="998" cy="70" r="4" fill="#DC2626"/>
+  <text x="1012" y="75" fill="#A1A1AA" font-family="monospace" font-size="12">LATENCY: 14ms · 30 FPS</text>
+
+  <!-- Left Panel: Edge Vision Node -->
+  <rect x="64" y="156" width="420" height="496" rx="14" fill="#141416" stroke="#27272A"/>
+  <text x="92" y="194" fill="#A1A1AA" font-family="monospace" font-size="13" letter-spacing="1.5">01 // EDGE VISION NODE</text>
+  <line x1="64" y1="214" x2="484" y2="214" stroke="#27272A"/>
+
+  <!-- Facial wireframe box -->
+  <rect x="92" y="238" width="204" height="204" rx="10" fill="#0E0E10" stroke="#27272A"/>
+  <!-- Corner brackets -->
+  <path d="M108 268 V254 H122 M280 268 V254 H266 M108 412 V426 H122 M280 412 V426 H266" stroke="#52525B" stroke-width="1.5"/>
+  <!-- Face mesh geometry -->
+  <g stroke="#A1A1AA" stroke-width="1.2" opacity="0.85">
+    <polygon points="194,274 236,304 242,356 222,396 194,412 166,396 146,356 152,304" fill="none"/>
+    <line x1="194" y1="274" x2="194" y2="412" stroke-opacity="0.4"/>
+    <line x1="152" y1="304" x2="236" y2="304" stroke-opacity="0.35"/>
+    <line x1="146" y1="356" x2="242" y2="356" stroke-opacity="0.35"/>
+    <polygon points="168,326 184,322 184,334 168,334" fill="none"/>
+    <polygon points="204,322 220,326 220,334 204,334" fill="none"/>
+    <polyline points="194,326 186,356 202,356 194,326" fill="none"/>
+    <line x1="176" y1="380" x2="212" y2="380"/>
+  </g>
+  <g fill="#DC2626">
+    <circle cx="194" cy="274" r="3"/><circle cx="176" cy="328" r="3"/><circle cx="212" cy="328" r="3"/>
+    <circle cx="194" cy="356" r="3"/><circle cx="194" cy="412" r="3"/>
+  </g>
+
+  <!-- Right metrics inside left panel -->
+  <text x="316" y="276" fill="#71717A" font-family="monospace" font-size="11">CONFIDENCE</text>
+  <text x="316" y="302" fill="#F4F4F5" font-family="monospace" font-size="22" font-weight="600">98.4%</text>
+  <text x="316" y="344" fill="#71717A" font-family="monospace" font-size="11">PIPELINE</text>
+  <text x="316" y="366" fill="#D4D4D8" font-family="monospace" font-size="13">OpenCV</text>
+  <text x="316" y="388" fill="#D4D4D8" font-family="monospace" font-size="13">MediaPipe</text>
+  <text x="316" y="410" fill="#D4D4D8" font-family="monospace" font-size="13">TensorFlow</text>
+
+  <!-- Gesture block -->
+  <rect x="92" y="466" width="364" height="156" rx="10" fill="#0E0E10" stroke="#27272A"/>
+  <text x="116" y="500" fill="#71717A" font-family="monospace" font-size="11">HAND GESTURE TRIGGER</text>
+  <text x="116" y="528" fill="#F4F4F5" font-family="monospace" font-size="15">OPEN_PALM // VERIFIED</text>
+  <rect x="116" y="552" width="176" height="36" rx="6" fill="#DC2626" fill-opacity="0.14" stroke="#DC2626"/>
+  <circle cx="136" cy="570" r="4" fill="#DC2626"/>
+  <text x="150" y="575" fill="#F4F4F5" font-family="monospace" font-size="12" font-weight="600">ACCESS GRANTED</text>
+
+  <!-- Center Node: MQTT Broker -->
+  <path d="M484 340 H544 V380 H560" stroke="#52525B" stroke-width="1.5"/>
+  <path d="M484 544 H544 V436 H560" stroke="#DC2626" stroke-width="1.5"/>
+  <rect x="560" y="332" width="212" height="148" rx="12" fill="#141416" stroke="#3F3F46"/>
+  <text x="582" y="366" fill="#A1A1AA" font-family="monospace" font-size="12">02 // MQTT BROKER</text>
+  <line x1="560" y1="382" x2="772" y2="382" stroke="#27272A"/>
+  <text x="582" y="410" fill="#F4F4F5" font-family="monospace" font-size="12">PUB: auth/request</text>
+  <text x="582" y="434" fill="#D4D4D8" font-family="monospace" font-size="12">SUB: lock/control</text>
+  <text x="582" y="458" fill="#71717A" font-family="monospace" font-size="11">QoS 1 · JSON Payload</text>
+  <path d="M772 406 H848" stroke="#DC2626" stroke-width="1.5"/>
+  <polygon points="848,401 858,406 848,411" fill="#DC2626"/>
+
+  <!-- Right Panel: Raspberry Pi & Telemetry -->
+  <rect x="858" y="156" width="358" height="496" rx="14" fill="#141416" stroke="#27272A"/>
+  <text x="886" y="194" fill="#A1A1AA" font-family="monospace" font-size="13" letter-spacing="1.5">03 // RASPBERRY PI NODE</text>
+  <line x1="858" y1="214" x2="1216" y2="214" stroke="#27272A"/>
+
+  <!-- Schematic board -->
+  <rect x="886" y="242" width="302" height="184" rx="10" fill="#0E0E10" stroke="#27272A"/>
+  <rect x="914" y="262" width="180" height="16" rx="2" fill="none" stroke="#52525B"/>
+  <g fill="#71717A">
+    <circle cx="926" cy="270" r="2"/><circle cx="942" cy="270" r="2"/><circle cx="958" cy="270" r="2"/>
+    <circle cx="974" cy="270" r="2"/><circle cx="990" cy="270" r="2"/><circle cx="1006" cy="270" r="2"/>
+    <circle cx="1022" cy="270" r="2"/><circle cx="1038" cy="270" r="2"/><circle cx="1054" cy="270" r="2"/>
+    <circle cx="1070" cy="270" r="2"/>
+  </g>
+  <rect x="984" y="308" width="66" height="66" rx="6" fill="#18181B" stroke="#52525B"/>
+  <text x="1001" y="346" fill="#A1A1AA" font-family="monospace" font-size="12">BCM</text>
+  <rect x="1126" y="286" width="44" height="42" rx="4" fill="#18181B" stroke="#3F3F46"/>
+  <rect x="1126" y="344" width="44" height="42" rx="4" fill="#18181B" stroke="#3F3F46"/>
+  <text x="914" y="408" fill="#71717A" font-family="monospace" font-size="11">GPIO 18 · RELAY CONTROLLER</text>
+
+  <!-- Telemetry Panel -->
+  <rect x="886" y="452" width="302" height="170" rx="10" fill="#0E0E10" stroke="#27272A"/>
+  <text x="910" y="484" fill="#71717A" font-family="monospace" font-size="11">ACTUATOR TELEMETRY</text>
+  <text x="910" y="514" fill="#F4F4F5" font-family="monospace" font-size="13">SOLENOID_LOCK: UNLOCKED</text>
+  <text x="910" y="538" fill="#A1A1AA" font-family="monospace" font-size="12">VOLTAGE: 5.02V · PULSE: 1500ms</text>
+  <polyline points="910,596 948,596 966,574 988,598 1030,596 1054,562 1126,562 1144,596 1164,596" stroke="#A1A1AA" stroke-width="1.5" fill="none"/>
+  <circle cx="1090" cy="562" r="4" fill="#DC2626"/>
+</svg>

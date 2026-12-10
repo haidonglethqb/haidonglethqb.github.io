@@ -1,6 +1,5 @@
-import React, { useRef } from 'react';
-import { motion, useInView } from 'framer-motion';
-import { CalendarIcon } from './Icons';
+import React from 'react';
+import { motion } from 'framer-motion';
 import './Experience.css';
 
 interface ExperienceItem {
@@ -18,117 +17,87 @@ const experiences: ExperienceItem[] = [
   {
     id: 1,
     company: 'HR Cloud',
-    logo: '/hrcloud.svg',
-    role: 'Junior Software Engineer',
-    period: 'November 2025 - Present',
+    logo: `${process.env.PUBLIC_URL}/hrcloud.svg`,
+    role: 'Junior Software & QA Engineer',
+    period: 'Nov 2025 — Present',
     type: 'Full-time',
     description: [
-      'Developed full-stack modules for the HR management platform using React, Node.js, and MySQL/MongoDB',
-      'Built reusable UI components, improved UX flows, and optimized front-end performance',
-      'Implemented secure and scalable backend APIs, authentication/authorization workflows',
-      'Collaborated with cross-functional teams to deliver new features and maintain system stability',
-      'Contributed to CI/CD automation, deployment pipelines, and cloud infrastructure (AWS/Docker)',
+      'Developed and verified full-stack modules for the HR management platform using React, Node.js, and MySQL/MongoDB.',
+      'Maintained automated mobile and web test suites in C# (MSTest), validating feature specs and release stability.',
+      'Contributed to backend APIs, authentication workflows, and AWS/Docker deployment pipelines.',
     ],
-    skills: ['React', 'Node.js', 'MySQL', 'MongoDB', 'AWS', 'Docker'],
+    skills: ['React', 'Node.js', 'C#', 'MSTest', 'MySQL', 'MongoDB', 'AWS', 'Docker'],
   },
   {
     id: 2,
     company: 'ShopBack',
-    logo: '/shopback.svg',
+    logo: `${process.env.PUBLIC_URL}/shopback.svg`,
     role: 'Software Engineer',
-    period: 'June 2025 - October 2025',
+    period: 'Jun 2025 — Oct 2025',
     type: 'Full-time',
     description: [
-      'Built and maintained full-stack features for internal and customer-facing web applications',
-      'Designed backend services, optimized database queries, and refactored legacy code',
-      'Collaborated with product managers and developers to analyze requirements and design solutions',
-      'Integrated third-party services and developed unit/integration tests',
-      'Participated in code reviews and contributed to CI/CD pipelines',
+      'Built and maintained full-stack features across internal tooling and customer-facing web applications.',
+      'Optimized database queries, refactored legacy modules, and integrated third-party services.',
+      'Wrote unit and integration tests while participating in code reviews and CI/CD pipelines.',
     ],
-    skills: ['Node.js', 'TypeScript', 'React', 'REST APIs', 'CI/CD'],
+    skills: ['TypeScript', 'React', 'Node.js', 'REST APIs', 'CI/CD'],
   },
 ];
 
 const Experience: React.FC = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
-
   return (
-    <section id="experience" className="experience section" ref={ref}>
-      <motion.div
-        initial={{ opacity: 0, y: 50 }}
-        animate={isInView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.8 }}
-      >
-        <h2 className="section-title">Work Experience</h2>
-        <p className="section-subtitle">My professional journey</p>
-      </motion.div>
+    <section id="experience" className="section">
+      <div className="container">
+        <div className="section-header">
+          <div>
+            <span className="section-eyebrow">02 / Experience</span>
+            <h2 className="section-title">Work History</h2>
+          </div>
+        </div>
 
-      <div className="experience-timeline">
-        {experiences.map((exp, index) => (
-          <motion.div
-            key={exp.id}
-            className="timeline-item"
-            initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
-            animate={isInView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.6, delay: index * 0.2 }}
-          >
-            <div className="timeline-marker">
-              <motion.div 
-                className="marker-logo"
-                whileHover={{ scale: 1.1 }}
-              >
-                <img src={exp.logo} alt={`${exp.company} logo`} />
-              </motion.div>
-              <div className="marker-line" />
-            </div>
-
-            <motion.div 
-              className="timeline-content"
-              whileHover={{ scale: 1.02, y: -5 }}
-              transition={{ duration: 0.3 }}
+        <div className="experience-list">
+          {experiences.map((exp) => (
+            <motion.div
+              key={exp.id}
+              className="experience-row"
+              initial={{ opacity: 0, y: 12 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: '-40px' }}
+              transition={{ duration: 0.35 }}
             >
-              <div className="content-header">
-                <div className="company-info">
-                  <div className="company-logo-small">
+              <div className="experience-period-col">
+                <span className="experience-period">{exp.period}</span>
+                <span className="experience-type">{exp.type}</span>
+              </div>
+
+              <div>
+                <div className="experience-head">
+                  <div className="company-badge">
                     <img src={exp.logo} alt={`${exp.company} logo`} />
                   </div>
                   <div>
-                    <h3 className="company-name">{exp.company}</h3>
-                    <span className="role-title">{exp.role}</span>
+                    <h3 className="experience-company">{exp.company}</h3>
+                    <span className="experience-role">{exp.role}</span>
                   </div>
                 </div>
-                <div className="meta-info">
-                  <span className="period">
-                    <CalendarIcon size={14} /> {exp.period}
-                  </span>
-                  <span className={`badge ${exp.type === 'Full-time' ? 'badge-primary' : 'badge-secondary'}`}>
-                    {exp.type}
-                  </span>
+
+                <ul className="experience-bullets">
+                  {exp.description.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+
+                <div className="experience-skills">
+                  {exp.skills.map((skill) => (
+                    <span key={skill} className="tag">
+                      {skill}
+                    </span>
+                  ))}
                 </div>
               </div>
-
-              <ul className="description-list">
-                {exp.description.map((desc, i) => (
-                  <motion.li 
-                    key={i}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={isInView ? { opacity: 1, x: 0 } : {}}
-                    transition={{ delay: 0.3 + i * 0.1 }}
-                  >
-                    {desc}
-                  </motion.li>
-                ))}
-              </ul>
-
-              <div className="skills-used">
-                {exp.skills.map((skill) => (
-                  <span key={skill} className="skill-tag">{skill}</span>
-                ))}
-              </div>
             </motion.div>
-          </motion.div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );
